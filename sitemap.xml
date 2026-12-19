@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://dhhyuk.github.io/paperleaf/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dhhyuk.github.io/paperleaf/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dhhyuk.github.io/paperleaf/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dhhyuk.github.io/paperleaf/"/>
+  </url>
+  <url>
+    <loc>https://dhhyuk.github.io/paperleaf/ko/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dhhyuk.github.io/paperleaf/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://dhhyuk.github.io/paperleaf/ko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://dhhyuk.github.io/paperleaf/"/>
+  </url>
+  <url>
+    <loc>https://dhhyuk.github.io/paperleaf-support/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://dhhyuk.github.io/paperleaf-support/privacy.html</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+</urlset>
